@@ -6,8 +6,6 @@ Platform:
 - Windows.Desktop
 InstallerType: nullsoft
 Scope: user
-InstallerSwitches:
-  SilentWithProgress: /P
 ExpectedReturnCodes:
 - InstallerReturnCode: 1603
   ReturnResponse: custom
